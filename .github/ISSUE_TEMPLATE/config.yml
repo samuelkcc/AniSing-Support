@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: AniSing Support
+    url: https://anising.com/support.html
+    about: Find troubleshooting steps and reporting information.
+  - name: AniSing App Privacy Policy
+    url: https://anising.com/app-privacy.html
+    about: Learn how AniSing handles media, recordings and cloud access.
